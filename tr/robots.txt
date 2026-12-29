@@ -1,0 +1,8 @@
+# ChatGPT search reads the site with this one.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://onatakduman.github.io/pocket-photocopy/tr/sitemap.xml
